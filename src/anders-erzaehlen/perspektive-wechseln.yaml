@@ -32,9 +32,6 @@ blocks:
             correct: false
             info: „I“ ist die Figur im Text, nicht die Autorin oder der Autor.
         explanation: „I“ zeigt, dass eine Figur der Geschichte erzählt.
-        links:
-          - title: Lernlandkarte Englisch · Perspektivwechsel
-            url: https://lernapps.net/apps/map/englisch/c/perspektive-wechseln/
   - type: section
     id: lesen
     title: Lies „The Late Bus“
@@ -111,9 +108,6 @@ blocks:
             correct: false
             info: Mrs Parker ruft nur, dass Sophie den Bus nehmen soll.
         explanation: Sophie schließt aus dem, was sie sieht.
-        links:
-          - title: Lernlandkarte Englisch · Perspektivwechsel
-            url: https://lernapps.net/apps/map/englisch/c/perspektive-wechseln/
       - type: quote
         text: |
           **15** At school Mr Hill was waiting at the door.
@@ -173,9 +167,6 @@ blocks:
           - left: "Zeile 19: Ellie smiled."
             right: Ellie ist freundlich
         explanation: „Tight“ (eng) zeigt Anspannung, „terrible“ (schrecklich) zeigt Traurigkeit und „smiled“ zeigt Freundlichkeit.
-        links:
-          - title: Lernlandkarte Englisch · Perspektivwechsel
-            url: https://lernapps.net/apps/map/englisch/c/perspektive-wechseln/
       - type: text
         text: "**Stufe 2: Belegen mit Zeilen**"
       - type: multiple-choice
@@ -195,9 +186,6 @@ blocks:
             correct: false
             info: Ein Ereignis.
         explanation: Das Wort „thought“ zeigt eine Vermutung.
-        links:
-          - title: Lernlandkarte Englisch · Perspektivwechsel
-            url: https://lernapps.net/apps/map/englisch/c/perspektive-wechseln/
       - type: single-choice
         id: sicht-wissen
         text: "Welche Zeile zeigt, dass Sophie erst jetzt merkt, dass etwas fehlt?"
@@ -212,9 +200,6 @@ blocks:
             correct: false
             info: Ein Ereignis.
         explanation: Die Figur weiß nur, was sie bemerkt.
-        links:
-          - title: Lernlandkarte Englisch · Perspektivwechsel
-            url: https://lernapps.net/apps/map/englisch/c/perspektive-wechseln/
       - type: text
         text: "**Stufe 3: Meinung**"
       - type: multiple-choice
@@ -234,9 +219,6 @@ blocks:
             correct: false
             info: Ellie kommt in Sophies Geschichte vor.
         explanation: Mit der Sicht ändert sich, was wir wissen und fühlen.
-        links:
-          - title: Lernlandkarte Englisch · Perspektivwechsel
-            url: https://lernapps.net/apps/map/englisch/c/perspektive-wechseln/
       - type: text
         text: "**Stufe 4: Neu erzählen**"
       - type: language-task

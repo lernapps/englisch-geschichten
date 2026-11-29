@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: What sagt, was passiert, nicht wann.
         explanation: Ort und Zeit stehen in where und when.
-        links:
-          - title: Lernlandkarte Englisch · Setting und Atmosphäre
-            url: https://lernapps.net/apps/map/englisch/c/setting-atmosphaere/
       - type: text
         text: "**Das kannst du danach:** Du sagst, wo und wann eine Geschichte spielt, und findest die Wörter, die eine Stimmung erzeugen. Du schreibst eine Szene mit anderer Stimmung neu."
   - type: section
@@ -117,9 +114,6 @@ blocks:
             correct: false
             info: Sie geht schneller.
         explanation: Die Wörter zeigen Unruhe.
-        links:
-          - title: Lernlandkarte Englisch · Setting und Atmosphäre
-            url: https://lernapps.net/apps/map/englisch/c/setting-atmosphaere/
       - type: quote
         text: |
           **15** The wind was still cold, but the way home felt shorter now.
@@ -186,9 +180,6 @@ blocks:
             correct: false
             info: Ellie ist auf dem Heimweg, und es wird dunkel.
         explanation: Ort und Zeit stehen am Anfang.
-        links:
-          - title: Lernlandkarte Englisch · Setting und Atmosphäre
-            url: https://lernapps.net/apps/map/englisch/c/setting-atmosphaere/
       - type: text
         text: "**Stufe 2: Belegen mit Zeilen**"
       - type: matching
@@ -202,9 +193,6 @@ blocks:
           - left: "Zeile 8: yellow light was weak"
             right: Licht
         explanation: Wetter, Licht und Geräusche machen die Stimmung.
-        links:
-          - title: Lernlandkarte Englisch · Setting und Atmosphäre
-            url: https://lernapps.net/apps/map/englisch/c/setting-atmosphaere/
       - type: multiple-choice
         id: stimmung-belege
         text: "Welche Zeilen machen die Stimmung unheimlich? Wähle alle richtigen."
@@ -222,9 +210,6 @@ blocks:
             correct: false
             info: Das nennt nur den Ort.
         explanation: Unheimlich machen Leere, Dunkelheit und Geräusche.
-        links:
-          - title: Lernlandkarte Englisch · Setting und Atmosphäre
-            url: https://lernapps.net/apps/map/englisch/c/setting-atmosphaere/
       - type: text
         text: "**Stufe 3: Meinung**"
       - type: multiple-choice
@@ -241,9 +226,6 @@ blocks:
             correct: false
             info: Das gehört noch zum unruhigen Teil.
         explanation: Warme Wörter wirken wie das Gegenteil der kalten.
-        links:
-          - title: Lernlandkarte Englisch · Setting und Atmosphäre
-            url: https://lernapps.net/apps/map/englisch/c/setting-atmosphaere/
       - type: text
         text: "**Stufe 4: Neu schreiben**"
       - type: language-task

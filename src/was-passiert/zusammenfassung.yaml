@@ -36,9 +36,6 @@ blocks:
             correct: false
             info: Das ist eine Nebensache.
         explanation: Wichtig ist, was die Geschichte weiterbringt.
-        links:
-          - title: Lernlandkarte Englisch · Zusammenfassen
-            url: https://lernapps.net/apps/map/englisch/c/zusammenfassung/
       - type: text
         text: "**Das kannst du danach:** Du findest in einer Geschichte das Wichtigste und schreibst es in wenigen Sätzen auf. Du lässt Einzelheiten und deine Meinung weg."
       - type: text
@@ -98,9 +95,6 @@ blocks:
             correct: true
             info: Alles Wichtige, kurz und ohne Meinung.
         explanation: Kurz und mit allem Wichtigen.
-        links:
-          - title: Lernlandkarte Englisch · Zusammenfassen
-            url: https://lernapps.net/apps/map/englisch/c/zusammenfassung/
       - type: matching
         id: zusammen-zuordnen
         text: "Ordne die Sätze aus der Geschichte vom Goldfisch zu."
@@ -112,9 +106,6 @@ blocks:
           - left: It is a funny story.
             right: Meinung, bleibt draußen
         explanation: Nur Ereignisse kommen in die Zusammenfassung.
-        links:
-          - title: Lernlandkarte Englisch · Zusammenfassen
-            url: https://lernapps.net/apps/map/englisch/c/zusammenfassung/
       - type: ordering
         id: zusammen-ordnen
         text: "Das ist die Zusammenfassung einer anderen Geschichte. Ordne die drei Sätze in der Reihenfolge der Geschichte."
@@ -123,9 +114,6 @@ blocks:
           - He looked for it everywhere.
           - A girl found it in the garden.
         explanation: Erst das Problem, dann die Suche, dann die Lösung.
-        links:
-          - title: Lernlandkarte Englisch · Zusammenfassen
-            url: https://lernapps.net/apps/map/englisch/c/zusammenfassung/
       - type: language-task
         id: zusammen-kuerzen
         languages: { source: de, target: en }

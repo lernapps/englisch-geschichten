@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Das ist simple present, nicht simple past.
         explanation: Die Zeit ist die der Geschichte, die Worte sind deine.
-        links:
-          - title: Lernlandkarte Englisch · Nacherzählen
-            url: https://lernapps.net/apps/map/englisch/c/nacherzaehlen/
       - type: text
         text: "**Das kannst du danach:** Du erzählst eine Geschichte am Geschichtenberg Station für Station nach, im simple past und in eigenen Worten."
       - type: text
@@ -88,9 +85,6 @@ blocks:
           - The kitten followed them to the bus.
           - Mrs Parker said yes to the kitten and they took it home.
         explanation: "Markt, Kätzchen sehen, Kätzchen folgt, nach Hause nehmen."
-        links:
-          - title: Lernlandkarte Englisch · Nacherzählen
-            url: https://lernapps.net/apps/map/englisch/c/nacherzaehlen/
       - type: single-choice
         id: nacherzaehlen-fehler
         text: "Peter erzählt die Geschichte vom Markt nach: „Sophie and Mrs Parker are at the market. A tiny black kitten walks behind them to the bus. Mrs Parker agrees and they take the kitten home.“ Was ist falsch?"
@@ -105,9 +99,6 @@ blocks:
             correct: false
             info: Peter sagt es mit anderen Worten.
         explanation: Beim Nacherzählen bleibt die Zeit der Geschichte.
-        links:
-          - title: Lernlandkarte Englisch · Nacherzählen
-            url: https://lernapps.net/apps/map/englisch/c/nacherzaehlen/
       - type: single-choice
         id: nacherzaehlen-station
         text: "Ellie erzählt dieselbe Geschichte nach: „Sophie and Mrs Parker went to the market. Sophie saw a kitten. Mrs Parker said yes to the kitten and they took it home.“ Was fehlt?"
@@ -122,9 +113,6 @@ blocks:
             correct: false
             info: Alle Verben stehen im simple past.
         explanation: Zu jedem Fähnchen gehört ein Satz.
-        links:
-          - title: Lernlandkarte Englisch · Nacherzählen
-            url: https://lernapps.net/apps/map/englisch/c/nacherzaehlen/
       - type: language-task
         id: nacherzaehlen-schreiben-satz
         languages: { source: de, target: en }

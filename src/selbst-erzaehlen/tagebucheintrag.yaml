@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Das sagt, was jetzt gerade passiert, nicht, was passiert ist.
         explanation: Ein Tagebucheintrag steht im simple past.
-        links:
-          - title: Lernlandkarte Englisch · Einen Tagebucheintrag schreiben
-            url: https://lernapps.net/apps/map/englisch/c/tagebucheintrag/
       - type: text
         text: "**Das kannst du danach:** Du schreibst einen Tagebucheintrag mit Anrede und Datum. Du erzählst, was an deinem Tag passiert ist, und sagst, wie du dich gefühlt hast."
       - type: text
@@ -87,9 +84,6 @@ blocks:
           - In the afternoon I saw a big fish in the water.
           - In the evening I was tired and went to bed early.
         explanation: "Morgen, Mittag, Nachmittag mit dem besten Moment, Abend."
-        links:
-          - title: Lernlandkarte Englisch · Einen Tagebucheintrag schreiben
-            url: https://lernapps.net/apps/map/englisch/c/tagebucheintrag/
       - type: language-task
         id: tagebuch-anrede
         languages: { source: de, target: en }
@@ -170,9 +164,6 @@ blocks:
             correct: false
             info: Monday, 12 January steht da.
         explanation: Ein Eintrag steht im simple past und sagt, wie du dich gefühlt hast.
-        links:
-          - title: Lernlandkarte Englisch · Einen Tagebucheintrag schreiben
-            url: https://lernapps.net/apps/map/englisch/c/tagebucheintrag/
       - type: language-task
         id: tagebuch-hoeren
         languages: { source: de, target: en }

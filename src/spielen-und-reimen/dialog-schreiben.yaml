@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Das ist eine Zeile aus einer Geschichte, nicht aus einem Skript.
         explanation: Im Skript steht vor dem Doppelpunkt, wer spricht.
-        links:
-          - title: Lernlandkarte Englisch · Dialog schreiben
-            url: https://lernapps.net/apps/map/englisch/c/dialog-schreiben/
       - type: text
         text: "**Das kannst du danach:** Du schreibst einen kurzen Dialog in Skriptform: erst der Name, dann ein Doppelpunkt, dann ein kurzer Satz. Du sagst, wer spielt, wo die Szene ist und was passiert."
       - type: text
@@ -88,9 +85,6 @@ blocks:
           - left: "Wow, what a funny dog! Can I see it, Ellie?"
             right: Peter
         explanation: Die Anrede zeigt, wer spricht.
-        links:
-          - title: Lernlandkarte Englisch · Dialog schreiben
-            url: https://lernapps.net/apps/map/englisch/c/dialog-schreiben/
       - type: ordering
         id: dialog-ordnen
         text: "Sophie frühstückt bei den Parkers. Bringe die Zeilen des Dialogs in die richtige Reihenfolge."
@@ -100,9 +94,6 @@ blocks:
           - "Mrs Parker: Would you like some toast?"
           - "Sophie: Yes, please."
         explanation: "Sophie kommt herein, grüßt, dann folgen Frage und Antwort."
-        links:
-          - title: Lernlandkarte Englisch · Dialog schreiben
-            url: https://lernapps.net/apps/map/englisch/c/dialog-schreiben/
       - type: multiple-choice
         id: dialog-fehler
         text: "Mr Hill sammelt Zeilen für die Szene „At the market“. Welche Zeilen sind falsch aufgeschrieben? Wähle alle. Satzzeichen am Ende zählen hier nicht."
@@ -123,9 +114,6 @@ blocks:
             correct: false
             info: Das ist richtig. Der Sprecher steht vor dem Doppelpunkt.
         explanation: "Vorne steht der Sprecher mit Doppelpunkt, dann nur der Satz."
-        links:
-          - title: Lernlandkarte Englisch · Dialog schreiben
-            url: https://lernapps.net/apps/map/englisch/c/dialog-schreiben/
       - type: language-task
         id: dialog-luecken
         languages: { source: de, target: en }

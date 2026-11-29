@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Suddenly zeigt etwas Unerwartetes, nicht den Anfang.
         explanation: Ein Wegweiser am Satzanfang zeigt, wo die Geschichte gerade ist.
-        links:
-          - title: Lernlandkarte Englisch · Verbindungswörter beim Erzählen
-            url: https://lernapps.net/apps/map/englisch/c/verbindungswoerter-erzaehlen/
       - type: text
         text: "**Das kannst du danach:** Du setzt die richtigen Wegweiser in eine Geschichte und ordnest so Sätze in der Reihenfolge, in der sie passieren."
   - type: section
@@ -70,9 +67,6 @@ blocks:
           - left: Finally we got to school.
             right: ending
         explanation: Der Wegweiser zeigt die Station am Berg.
-        links:
-          - title: Lernlandkarte Englisch · Verbindungswörter beim Erzählen
-            url: https://lernapps.net/apps/map/englisch/c/verbindungswoerter-erzaehlen/
       - type: language-task
         id: verbindung-waehlen
         languages: { source: de, target: en }
@@ -102,9 +96,6 @@ blocks:
           - Suddenly all the lights went out.
           - Finally the lights were on again.
         explanation: Die Wegweiser zeigen die Reihenfolge, suddenly leitet den climax ein.
-        links:
-          - title: Lernlandkarte Englisch · Verbindungswörter beim Erzählen
-            url: https://lernapps.net/apps/map/englisch/c/verbindungswoerter-erzaehlen/
       - type: language-task
         id: verbindung-schreiben
         languages: { source: de, target: en }
