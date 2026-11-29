@@ -33,9 +33,6 @@ blocks:
             correct: false
             info: Das Ende sagt, wie die Geschichte ausgeht.
         explanation: Der Anfang sagt, wer, wo und wann.
-        links:
-          - title: Lernlandkarte Englisch · Eine Geschichte schreiben
-            url: https://lernapps.net/apps/map/englisch/c/geschichte-erzaehlen/
       - type: text
         text: "**Das kannst du danach:** Du planst eine kurze Geschichte am Geschichtenberg. Dann schreibst du sie mit Anfang, Mitte und Ende im simple past auf."
       - type: text
@@ -91,9 +88,6 @@ blocks:
           - left: Ellie takes the dog home
             right: ending
         explanation: "Am Anfang stehen who, where und when. Der climax ist der spannendste Moment."
-        links:
-          - title: Lernlandkarte Englisch · Eine Geschichte schreiben
-            url: https://lernapps.net/apps/map/englisch/c/geschichte-erzaehlen/
       - type: single-choice
         id: schreiben-plan
         text: Peter hat diesen Plan gemacht. Was stimmt nicht?
@@ -115,9 +109,6 @@ blocks:
             correct: false
             info: Das Ende steht da, he eats dinner.
         explanation: Am Gipfel muss etwas Spannendes passieren.
-        links:
-          - title: Lernlandkarte Englisch · Eine Geschichte schreiben
-            url: https://lernapps.net/apps/map/englisch/c/geschichte-erzaehlen/
       - type: multiple-choice
         id: schreiben-anfang
         text: "Ein Kind schreibt den Anfang: „It was a cold Tuesday. Something happened.“ Was fehlt? Wähle alle richtigen."
@@ -135,9 +126,6 @@ blocks:
             correct: false
             info: Der Höhepunkt kommt später, nicht im Anfang.
         explanation: Der Anfang nennt Figuren, Ort und Zeit.
-        links:
-          - title: Lernlandkarte Englisch · Eine Geschichte schreiben
-            url: https://lernapps.net/apps/map/englisch/c/geschichte-erzaehlen/
       - type: language-task
         id: schreiben-saetze
         languages: { source: de, target: en }

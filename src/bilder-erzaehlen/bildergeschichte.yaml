@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Das ist das simple present, eine Geschichte steht im simple past.
         explanation: Beschreiben steht im present, erzählen im simple past.
-        links:
-          - title: Lernlandkarte Englisch · Bildergeschichte
-            url: https://lernapps.net/apps/map/englisch/c/bildergeschichte/
       - type: text
         text: "**Das kannst du danach:** Du schreibst zu vier Bildern einen zusammenhängenden Text im simple past und verbindest die Sätze mit Wegweisern."
   - type: section
@@ -92,9 +89,6 @@ blocks:
             correct: true
             info: simple past und Wegweiser, so wird es erzählt.
         explanation: Am besten steht eine Bildergeschichte im simple past und hat Wegweiser.
-        links:
-          - title: Lernlandkarte Englisch · Bildergeschichte
-            url: https://lernapps.net/apps/map/englisch/c/bildergeschichte/
       - type: figure
         image: images/bildfolge-amir-katze.svg
         alt: "Vier Bilder. Bild 1 zeigt einen Jungen mit Rucksack, der im Regen nach Hause geht. Auf Bild 2 bleibt er unter einem Baum stehen und hält die Hand ans Ohr, hinter dem Baum schaut eine kleine Katze hervor. Auf Bild 3 springt die Katze in seine Arme. Auf Bild 4 sitzt der Junge in einem Zimmer, die Katze trinkt aus einer Schale."
@@ -110,9 +104,6 @@ blocks:
           - A little cat is jumping into his arms.
           - The cat is drinking milk in the house.
         explanation: Die Sätze folgen den Bildern 1 bis 4.
-        links:
-          - title: Lernlandkarte Englisch · Bildergeschichte
-            url: https://lernapps.net/apps/map/englisch/c/bildergeschichte/
       - type: language-task
         id: folge-schreiben
         languages: { source: de, target: en }

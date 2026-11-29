@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Das sagt, wie viele es gibt, nicht wo.
         explanation: Auf where antwortest du mit einem Ort.
-        links:
-          - title: Lernlandkarte Englisch · Bildbeschreibung
-            url: https://lernapps.net/apps/map/englisch/c/bild-beschreiben/
       - type: text
         text: "**Das kannst du danach:** Du sagst, wo in einem Bild etwas ist, und beschreibst, was da ist und was gerade passiert."
       - type: text
@@ -95,9 +92,6 @@ blocks:
           - left: the ice cream
             right: in the middle on the right
         explanation: Lies erst die Reihe, dann die Spalte.
-        links:
-          - title: Lernlandkarte Englisch · Bildbeschreibung
-            url: https://lernapps.net/apps/map/englisch/c/bild-beschreiben/
       - type: language-task
         id: bild-luecke
         languages: { source: de, target: en }

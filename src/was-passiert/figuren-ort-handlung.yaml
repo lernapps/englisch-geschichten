@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Auch Amir kommt vor.
         explanation: Figuren sind Personen oder Tiere.
-        links:
-          - title: Lernlandkarte Englisch · Figuren, Ort und Handlung
-            url: https://lernapps.net/apps/map/englisch/c/figuren-ort-handlung/
       - type: text
         text: "**Das kannst du danach:** Du findest in einer Geschichte heraus, wer vorkommt, wo und wann sie spielt und was passiert. Du schreibst es in die story map und hängst die Ereignisse an den Berg."
       - type: text
@@ -105,9 +102,6 @@ blocks:
             correct: false
             info: Das ist die Zeit, Feld when.
         explanation: Figuren sind Personen oder Tiere.
-        links:
-          - title: Lernlandkarte Englisch · Figuren, Ort und Handlung
-            url: https://lernapps.net/apps/map/englisch/c/figuren-ort-handlung/
       - type: single-choice
         id: figuren-where
         text: Wo spielt die Geschichte? Wähle den Eintrag für where.
@@ -122,9 +116,6 @@ blocks:
             correct: false
             info: Das sagt, wann, nicht wo.
         explanation: Der Ort ist der Platz der ganzen Geschichte.
-        links:
-          - title: Lernlandkarte Englisch · Figuren, Ort und Handlung
-            url: https://lernapps.net/apps/map/englisch/c/figuren-ort-handlung/
       - type: single-choice
         id: figuren-when
         text: Wann spielt die Geschichte? Wähle den Eintrag für when.
@@ -139,9 +130,6 @@ blocks:
             correct: false
             info: Ein Schlüssel ist ein Ding, keine Zeit.
         explanation: Die Zeit ist ein Tag oder eine Tageszeit.
-        links:
-          - title: Lernlandkarte Englisch · Figuren, Ort und Handlung
-            url: https://lernapps.net/apps/map/englisch/c/figuren-ort-handlung/
       - type: ordering
         id: figuren-berg
         text: "Hänge die Ereignisse an den Berg. Ordne sie von der Station beginning bis zur Station ending."
@@ -151,9 +139,6 @@ blocks:
           - The key opens a blue box
           - They look at old photos
         explanation: "Putzen, Schlüssel finden, Kiste öffnen, Fotos ansehen."
-        links:
-          - title: Lernlandkarte Englisch · Figuren, Ort und Handlung
-            url: https://lernapps.net/apps/map/englisch/c/figuren-ort-handlung/
       - type: single-choice
         id: figuren-ende
         text: Die Fotos hängen am Fähnchen ending, nicht am Gipfel. Warum?
@@ -168,9 +153,6 @@ blocks:
             correct: false
             info: Am höchsten hängt der climax, der spannendste Moment.
         explanation: Der climax ist der spannendste Moment, danach folgt das Ende.
-        links:
-          - title: Lernlandkarte Englisch · Figuren, Ort und Handlung
-            url: https://lernapps.net/apps/map/englisch/c/figuren-ort-handlung/
       - type: language-task
         id: figuren-map-schreiben
         languages: { source: de, target: en }

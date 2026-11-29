@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Nur der Anfang ist ähnlich. Ein Reim hängt am Ende.
         explanation: Beim Reim zählt der Klang am Ende des Wortes.
-        links:
-          - title: Lernlandkarte Englisch · Gedichte und Reime
-            url: https://lernapps.net/apps/map/englisch/c/gedichte-reime/
       - type: text
         text: "**Das kannst du danach:** Du findest Reimwörter, sprichst kurze Verse laut nach und schreibst selbst einen Zweizeiler."
       - type: text
@@ -84,9 +81,6 @@ blocks:
           - left: boat
             right: coat
         explanation: Die Wörter haben die gleiche Endung und klingen am Ende gleich.
-        links:
-          - title: Lernlandkarte Englisch · Gedichte und Reime
-            url: https://lernapps.net/apps/map/englisch/c/gedichte-reime/
       - type: single-choice
         id: reime-zeile
         text: "Lies den Vers: „I see a bird up in the tree, and it is singing just for ...“ Welches Wort reimt sich auf tree und passt ans Ende?"
@@ -101,9 +95,6 @@ blocks:
             correct: false
             info: Der Sinn passt, aber all reimt sich nicht auf tree.
         explanation: Ein Reimwort passt zum Sinn und klingt am Ende wie das Wort der ersten Zeile.
-        links:
-          - title: Lernlandkarte Englisch · Gedichte und Reime
-            url: https://lernapps.net/apps/map/englisch/c/gedichte-reime/
       - type: single-choice
         id: reime-klang
         text: Welches Paar reimt sich im Klang?
@@ -119,9 +110,6 @@ blocks:
             correct: false
             info: Sie sehen fast gleich aus, klingen am Ende aber verschieden.
         explanation: Reime richten sich nach dem Klang. Die Buchstaben sagen es nicht immer.
-        links:
-          - title: Lernlandkarte Englisch · Gedichte und Reime
-            url: https://lernapps.net/apps/map/englisch/c/gedichte-reime/
       - type: ordering
         id: reime-verse
         text: "Ordne die vier Zeilen zu einem Gedicht. Zwei Paare reimen sich: wall und small, flew und too."
@@ -131,9 +119,6 @@ blocks:
           - "The big one sang, the small one flew,"
           - "and then the big one followed too."
         explanation: Die Vögel sitzen zuerst auf der Mauer, einer groß, einer klein. Dann singt der große, der kleine fliegt weg und der große folgt.
-        links:
-          - title: Lernlandkarte Englisch · Gedichte und Reime
-            url: https://lernapps.net/apps/map/englisch/c/gedichte-reime/
       - type: language-task
         id: reime-luecke
         languages: { source: de, target: en }
