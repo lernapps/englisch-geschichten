@@ -33,7 +33,7 @@ blocks:
       - type: text
         text: "**Das kannst du danach:** Du findest in einer Geschichte heraus, wer vorkommt, wo und wann sie spielt und was passiert. Du schreibst es in die story map und hängst die Ereignisse an den Berg."
       - type: text
-        text: Diese Wörter sind neu auf dem Klassenzimmer-Poster.
+        text: Mr Hill sammelt neue Wörter auf dem Klassenzimmer-Poster. Diese sind neu.
       - type: vocabulary
         caption: Klassenzimmer-Poster · Neue Wörter
         languages: { source: de, target: en }
